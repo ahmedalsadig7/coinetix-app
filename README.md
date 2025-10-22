@@ -71,7 +71,7 @@ CoineTix is a **Flutter-based cryptocurrency tracker** that lets users search fo
 
 **Ahmed Alsadig**  
 💼 Flutter Developer  
-📧 [ahmedalsadig7@gmail.com](mailto:ahmedalsadig80@gmail.com)  
+📧 [ahmedalsadig80@gmail.com](mailto:ahmedalsadig80@gmail.com)  
 🔗 [LinkedIn Profile](https://www.linkedin.com/in/ahmed-alsadig-466265179)   
 
 
