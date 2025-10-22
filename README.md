@@ -27,9 +27,11 @@ CoineTix is a **Flutter-based cryptocurrency tracker** that lets users search fo
 
 
 > Example:
-![Home Screen](assets/screenshots/homeScreen.png)
-![Search Screen](assets/screenshots/calculatorScreen.png)
-![Calculator Screen](assets/screenshots/priceScreen.png)
+<img src="assets/screenshots/homeScreen.png" alt="Home Screen" width="350">
+<img src="assets/screenshots/calculatorScreen.png" alt="Search Screen" width="350">
+<img src="assets/screenshots/priceScreen.png" alt="Calculator Screen" width="350">
+
+
 
 
 
